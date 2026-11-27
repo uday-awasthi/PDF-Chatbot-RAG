@@ -1,0 +1,1 @@
+Sample document for testing is not required. Upload any text-based PDF in the app. RAG combines retrieval with generation: first relevant document passages are retrieved, then a language model uses them to answer the user's question.
